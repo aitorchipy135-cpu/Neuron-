@@ -92,6 +92,15 @@ ul, ol {
     list-style: none;
 }
 
+button {
+    border: none;
+    background: none;
+
+    &:hover {
+        cursor: pointer;
+    }
+}
+
 /* Components */
 
 h1, .heading-h1 {
@@ -247,7 +256,7 @@ label:not([for="acceptance"]) {
     padding: var(--size-lg);
     z-index: 10;
 
-    &:target{
+    &.active {
         display: flex;
     } 
 }
